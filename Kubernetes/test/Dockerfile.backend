@@ -4,7 +4,7 @@ WORKDIR /app
 
 # Install git and clone repo in one layer
 RUN apt-get update && apt-get install -y git && \
-    git clone https://github.com/dineshkarthikalla8/PROJECT_NEW_BACKEND.git .
+    git clone https://github.com/2300033118/grocery-backend.git .
 
 # Build JAR (skip tests)
 RUN mvn clean package -DskipTests
